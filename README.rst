@@ -15,6 +15,8 @@ supports main public clouds such as GCP, AWS, and Azure for backup storage. Rohm
 backup tools such as PGHoard_ for PostgreSQL, MyHoard_ for MySQL, and Astacus_ for M3, ClickHouse,
 and other databases.
 
+**This project is now in read-only mode and will not receive further updates.**
+
 ..
    end-include-intro
 
